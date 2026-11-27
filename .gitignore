@@ -1,7 +1,7 @@
 scratch/ 
 output/
 output*/
-
+uv.lock
 
 src/taming-transformers/
 ablation_*/

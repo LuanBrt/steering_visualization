@@ -12,7 +12,7 @@ import types
 from typing import List
 
 # The upstream setup.py does not discover taming's namespace packages. Keep
-# the editable source checkout importable when installed from requirements.txt.
+# the editable source checkout importable when installed with uv.
 _taming_source = Path(__file__).resolve().parent / "src" / "taming-transformers"
 if _taming_source.is_dir():
     sys.path.insert(0, str(_taming_source))
