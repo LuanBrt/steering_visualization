@@ -1,5 +1,9 @@
 # Latent visualization with VQGAN and Gemma
 
+This project was developed for the Generative Models for Images course in the Postgraduate Program in Computer Science at the Federal University of Minas Gerais (UFMG).
+
+**Authors:** Clarissa Loures, Danil Pimentel, Gabriel Veloso, Kamil Nuriev, and Luan Borges.
+
 The goal of this project is to inspect text-vision alignment in intermediate representations of Gemma 3. The project is based on [Representations of Text and Images Align From Layer One](https://arxiv.org/abs/2601.08017), and it adapts their method by replacing the Deep Dream image generation backend by optimizing a VQGAN image latent instead. 
 
 The motivation is to see if the VQGAN pretrained image prior would be able to recover patterns like color and texture which are not well retrieved by the DeepDream approach.
